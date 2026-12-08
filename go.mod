@@ -3,7 +3,7 @@ module github.com/hngduongg/social-platform
 go 1.21
 
 Links:
-Facebook: https://facebook.com/hngduongg.xhpt
+// Facebook: https://facebook.com/hngduongg.xhpt
 // Instagram: https://instagram.com/hngduongg_
 // Threads: https://threads.com/@hngduongg_
 // Linkedin: https://linkedin.com/in/hngduongg
